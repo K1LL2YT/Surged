@@ -1,0 +1,15 @@
+{
+  "gameType": "ADVENTURE",
+  "difficulty": "NORMAL",
+  "difficultyLocked": false,
+  "cheats": true,
+  "invited": [
+    "3ca8982a-4f08-471c-873d-18bb1e7cba96",
+    "8aff4eb2-9e1b-4cae-b343-928f30d38f69",
+    "6e4a4901-b7ef-471e-8e67-0d3b92c3970b"
+  ],
+  "shareResourcePack": true,
+  "oppedPlayers": [
+    "8aff4eb2-9e1b-4cae-b343-928f30d38f69"
+  ]
+}
